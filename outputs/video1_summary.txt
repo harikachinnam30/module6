@@ -1,0 +1,19 @@
+Video tag: video1
+Source path: video1.mp4
+Segment start: 0.0 sec
+Segment duration: 30.0 sec
+Frames processed: 899
+FPS used: 29.983442877928855
+
+Optical Flow Evidence
+---------------------
+Average motion magnitude across frames: 0.5129
+Average horizontal flow (u): 0.0259
+Average vertical flow (v): -0.1374
+
+Tracking Validation Evidence
+----------------------------
+Average prediction error (pixels): 2.2491
+Average brightness error before compensation: 42.3158
+Average brightness error after compensation: 39.4471
+Brightness constancy is supported: compensated error is lower.
